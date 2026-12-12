@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ScreenScene | Create an Account</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="form-card">
+      <header class="form-header">
+        <p class="eyebrow">SCREENSCENE COMMUNITY</p>
+        <h1>Create your account</h1>
+        <p>Join fans who love discussing films and series.</p>
+      </header>
+
+      <form id="registrationForm" action="#" method="post" enctype="multipart/form-data">
+        <fieldset>
+          <legend>Personal information</legend>
+          <div class="field">
+            <label for="fullName">Full name <span aria-hidden="true">*</span></label>
+            <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required aria-required="true" autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="email">Email address <span aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required aria-required="true" autocomplete="email">
+          </div>
+          <div class="two-columns">
+            <div class="field">
+              <label for="password">Password <span aria-hidden="true">*</span></label>
+              <input type="password" id="password" name="password" minlength="6" required aria-required="true" autocomplete="new-password">
+              <small>At least 6 characters.</small>
+            </div>
+            <div class="field">
+              <label for="confirmPassword">Confirm password <span aria-hidden="true">*</span></label>
+              <input type="password" id="confirmPassword" name="confirmPassword" minlength="6" required aria-required="true" autocomplete="new-password">
+            </div>
+          </div>
+          <div class="field">
+            <label for="dob">Date of birth <span aria-hidden="true">*</span></label>
+            <input type="date" id="dob" name="dob" required aria-required="true">
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>About you</legend>
+          <p class="group-label">Gender</p>
+          <div class="choices">
+            <label><input type="radio" name="gender" value="female" required> Female</label>
+            <label><input type="radio" name="gender" value="male"> Male</label>
+            <label><input type="radio" name="gender" value="prefer-not-to-say"> Prefer not to say</label>
+          </div>
+
+          <p class="group-label">Your interests</p>
+          <div class="choices">
+            <label><input type="checkbox" name="skills" value="reviews"> Reviewing</label>
+            <label><input type="checkbox" name="skills" value="writing"> Writing</label>
+            <label><input type="checkbox" name="skills" value="editing"> Video editing</label>
+            <label><input type="checkbox" name="skills" value="discussion"> Discussions</label>
+          </div>
+
+          <div class="field">
+            <label for="country">Country <span aria-hidden="true">*</span></label>
+            <select id="country" name="country" required aria-required="true">
+              <option value="">Select your country</option>
+              <option value="India">India</option>
+              <option value="United States">United States</option>
+              <option value="United Kingdom">United Kingdom</option>
+              <option value="Canada">Canada</option>
+              <option value="Australia">Australia</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="photo">Profile photo</label>
+            <input type="file" id="photo" name="photo" accept="image/*">
+          </div>
+        </fieldset>
+
+        <p id="formMessage" class="message" role="status" aria-live="polite"></p>
+        <div class="buttons">
+          <button type="submit">Create account</button>
+          <button type="reset" class="reset-button">Reset form</button>
+        </div>
+        <p class="footnote">Fields marked * are required. This front-end demo validates your entries but does not store or transmit account data.</p>
+      </form>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
