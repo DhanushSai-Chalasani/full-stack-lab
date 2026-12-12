@@ -1,0 +1,103 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Student Registration</title>
+  </head>
+  <body style="background-color: #eef2ff">
+    <h1 style="text-align: center; color: #3730a3">
+      College Student Registration
+    </h1>
+
+    <form action="#" method="post">
+      <table
+        border="1"
+        cellpadding="12"
+        cellspacing="3"
+        align="center"
+        style="background-color: white; width: 65%; border-collapse: separate"
+      >
+        <tr style="background-color: #3730a3; color: white">
+          <th colspan="2">Student Registration Form</th>
+        </tr>
+
+        <tr>
+          <td style="background-color: #e0e7ff">Full Name</td>
+          <td>
+            <input type="text" name="name" required />
+          </td>
+        </tr>
+
+        <tr>
+          <td style="background-color: #e0e7ff">Password</td>
+          <td>
+            <input type="password" name="password" required />
+          </td>
+        </tr>
+
+        <tr>
+          <td style="background-color: #e0e7ff">Roll Number</td>
+          <td>
+            <input type="number" name="rollno" />
+          </td>
+        </tr>
+
+        <tr>
+          <td style="background-color: #e0e7ff">Date of Birth</td>
+          <td>
+            <input type="date" name="dob" />
+          </td>
+        </tr>
+
+        <tr>
+          <td style="background-color: #e0e7ff">Gender</td>
+          <td>
+            <input type="radio" name="gender" value="Male" /> Male
+            <input type="radio" name="gender" value="Female" /> Female
+            <input type="radio" name="gender" value="Other" /> Other
+          </td>
+        </tr>
+
+        <tr>
+          <td style="background-color: #e0e7ff">Favourite Subjects</td>
+          <td>
+            <input type="checkbox" name="subject" value="AI" /> AI
+            <input type="checkbox" name="subject" value="DBMS" /> DBMS
+            <input type="checkbox" name="subject" value="Java" /> Java
+            <input type="checkbox" name="subject" value="Web" /> Web Development
+          </td>
+        </tr>
+
+        <tr>
+          <td style="background-color: #e0e7ff">Department</td>
+          <td>
+            <select name="department">
+              <option value="CSE">Computer Science</option>
+              <option value="AIML">AI and ML</option>
+              <option value="ECE">Electronics</option>
+              <option value="IT">Information Technology</option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td style="background-color: #e0e7ff">About Yourself</td>
+          <td>
+            <textarea
+              name="about"
+              rows="4"
+              cols="30"
+              placeholder="Tell us about yourself"
+            ></textarea>
+          </td>
+        </tr>
+
+        <tr style="background-color: #c7d2fe">
+          <td colspan="2" align="center">
+            <input type="submit" value="Register" />
+            <input type="reset" value="Clear Form" />
+          </td>
+        </tr>
+      </table>
+    </form>
+  </body>
+</html>
