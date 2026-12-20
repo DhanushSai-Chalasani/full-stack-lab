@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab 3 | Hawkins Investigation Board</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="sticky-header">HAWKINS INVESTIGATION BOARD — fixed-style study header</header>
+
+  <main>
+    <h1>Where did the missing waffles go?</h1>
+    <p>The boxes below show static and relative positioning.</p>
+    <div class="position-demo">
+      <div class="box static-box">Static (normal flow)</div>
+      <div class="box relative-box">Relative (moved 18px down and right)</div>
+      <div class="box static-box">Another static box</div>
+    </div>
+
+    <h2>Float example</h2>
+    <img class="floating-image" src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500"
+         alt="Coffee cup">
+    <p class="float-text">This paragraph wraps beside the floated coffee image. Float was commonly used for wrapping text around images. Imagine the coffee machine has become the centre of the investigation. The paragraph flows beside it and continues below when it runs out of horizontal space.</p>
+    <div class="clear"></div>
+
+    <h2>Two-column layout: absolute sidebar + fluid content</h2>
+    <section class="layout">
+      <aside class="sidebar">
+        <strong>Evidence</strong>
+        <p>Waffle crumbs</p>
+        <p>One suspicious coffee cup</p>
+      </aside>
+      <article class="content">
+        <h3>Main investigation</h3>
+        <p>The parent uses position: relative. The sidebar uses position: absolute, so it is positioned inside the parent. The content has a left margin to leave room for the sidebar.</p>
+        <p>Resize the browser to see the fluid content area adapt.</p>
+      </article>
+    </section>
+
+    <p class="long-text">Scroll down to test the sticky header. Add more text if you want a longer page. In a real application, a sticky header can keep navigation available while reading. This sample header uses position: sticky at the top of the page.</p>
+    <p class="long-text">The investigation continues. The coffee machine has been questioned, but it refuses to talk. The waffles remain missing.</p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,34 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f5f3ef; color: #292929; }
+.site-header { text-align: center; padding: 28px; color: white; background: #252449; }
+.option { max-width: 950px; margin: 25px auto; padding: 20px; background: white; border-radius: 12px; }
+.blog-nav { padding: 10px; background: #eeeaf7; }
+.blog-nav a { color: #493b79; }
+.blog-layout { padding: 15px; background: #faf8ff; }
+.blog-content { float: left; width: 68%; padding: 15px; background: #e6f2f4; }
+.blog-sidebar { float: right; width: 28%; padding: 15px; background: #f7e8d8; }
+.clearfix { clear: both; }
+.blog-footer { padding: 12px; text-align: center; background: #292449; color: white; }
+
+/* Option B: Flexbox places the links in one row with even spacing. */
+.flex-nav { display: flex; justify-content: space-evenly; align-items: center; gap: 10px; padding: 15px; background: #e8f2e8; }
+.flex-nav a { text-decoration: none; color: #245b35; font-weight: bold; padding: 10px; }
+
+/* Option C: Grid controls the overall gallery columns. */
+.gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.gallery-card { overflow: hidden; border: 1px solid #ddd; border-radius: 10px; background: white; }
+.art { min-height: 135px; display: grid; place-items: center; font-size: 4rem; }
+.popcorn { background: #fff0c2; }
+.coffee { background: #ead5c1; }
+.music { background: #dce7f8; }
+.food { background: #f8dcdc; }
+
+/* Flexbox arranges the title and description inside each card. */
+.caption { display: flex; flex-direction: column; gap: 5px; padding: 14px; }
+.caption span { color: #666; font-size: 0.9rem; }
+
+@media (max-width: 600px) {
+  .blog-content, .blog-sidebar { float: none; width: 100%; margin-bottom: 10px; }
+  .flex-nav { flex-direction: column; }
+  .gallery { grid-template-columns: 1fr; }
+}

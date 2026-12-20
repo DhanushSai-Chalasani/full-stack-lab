@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab 2 | Coffee Machine Box Model</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Coffee Machine Components</h1>
+  <p>Each card is a box. Inspect its content, padding, border, and margin.</p>
+
+  <section class="machine-parts">
+    <div class="part block">☕ Water tank <small>display: block</small></div>
+    <div class="part inline">♨ Heater <small>display: inline</small></div>
+    <div class="part inline">⚙ Grinder <small>display: inline</small></div>
+  </section>
+
+  <h2>Inline-block comparison</h2>
+  <section class="machine-parts">
+    <div class="part inline-block">☕ Water tank <small>inline-block</small></div>
+    <div class="part inline-block">♨ Heater <small>inline-block</small></div>
+    <div class="part inline-block">⚙ Grinder <small>inline-block</small></div>
+  </section>
+
+  <h2>Box sizing comparison</h2>
+  <div class="sizing content-box">content-box<br>Width: 220px + padding + border</div>
+  <div class="sizing border-box">border-box<br>Width: 220px including padding + border</div>
+</body>
+</html>

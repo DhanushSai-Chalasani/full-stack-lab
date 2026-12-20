@@ -1,0 +1,52 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 20px; font-family: Arial, sans-serif; line-height: 1.6; color: #253044; }
+.sticky-header {
+  position: sticky; /* stays at the top when scrolling */
+  top: 0;
+  z-index: 5;
+  background: #263b63;
+  color: white;
+  padding: 14px;
+  margin: -20px -20px 20px;
+}
+.position-demo { padding: 10px; background: #f2f4f7; }
+.box { width: 220px; padding: 12px; margin: 8px; color: white; }
+.static-box { position: static; background: #557c55; }
+.relative-box {
+  position: relative; /* remains in flow, then visually offset */
+  top: 18px;
+  left: 18px;
+  background: #b66b32;
+}
+.floating-image {
+  float: left;
+  width: 160px;
+  margin: 0 16px 10px 0;
+  border-radius: 10px;
+}
+.clear { clear: both; }
+.layout {
+  position: relative; /* positioning reference for absolute sidebar */
+  min-height: 220px;
+  background: #f7f0e7;
+  padding: 18px;
+  border: 2px solid #d4b48c;
+}
+.sidebar {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  width: 170px;
+  padding: 12px;
+  background: #e6d2b5;
+}
+.content {
+  margin-left: 205px; /* leaves space for the sidebar */
+  padding: 10px;
+  background: white;
+}
+.long-text { margin: 70px 0; }
+@media (max-width: 600px) {
+  .sidebar { position: static; width: auto; }
+  .content { margin-left: 0; margin-top: 12px; }
+}

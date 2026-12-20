@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab 6 | Layouts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header"><h1>Screen & Supper</h1><p>Movies, music, and food worth talking about</p></header>
+
+  <section class="option">
+    <h2>Option A — Float Blog Layout</h2>
+    <nav class="blog-nav"><a href="#post">Latest post</a> · <a href="#sidebar">Recommendations</a></nav>
+    <div class="blog-layout">
+      <article class="blog-content" id="post">
+        <h3>Why movie nights need good snacks</h3>
+        <p>A movie night without snacks is like Game of Thrones without plot twists. Popcorn, fries, and a cold drink make the experience complete.</p>
+      </article>
+      <aside class="blog-sidebar" id="sidebar">
+        <h3>Watch list</h3><p>Stranger Things</p><p>Game of Thrones</p>
+      </aside>
+      <div class="clearfix"></div>
+    </div>
+    <footer class="blog-footer">Float layout footer — floats are cleared above.</footer>
+  </section>
+
+  <section class="option">
+    <h2>Option B — Flexbox Navbar</h2>
+    <nav class="flex-nav">
+      <a href="#home">Home</a><a href="#films">Films</a><a href="#songs">Songs</a><a href="#food">Food</a>
+    </nav>
+    <p>Flexbox distributes the navigation items evenly and stacks them on small screens.</p>
+  </section>
+
+  <section class="option">
+    <h2>Option C — CSS Grid Gallery + Flexbox Captions</h2>
+    <div class="gallery">
+      <article class="gallery-card">
+        <div class="art popcorn">🍿</div>
+        <div class="caption"><strong>Movie night</strong><span>Popcorn is mandatory.</span></div>
+      </article>
+      <article class="gallery-card">
+        <div class="art coffee">☕</div>
+        <div class="caption"><strong>Coffee break</strong><span>One more episode?</span></div>
+      </article>
+      <article class="gallery-card">
+        <div class="art music">🎧</div>
+        <div class="caption"><strong>Music time</strong><span>Let the playlist play.</span></div>
+      </article>
+      <article class="gallery-card">
+        <div class="art food">🍕</div>
+        <div class="caption"><strong>Food time</strong><span>Pizza solves many problems.</span></div>
+      </article>
+    </div>
+  </section>
+</body>
+</html>

@@ -1,0 +1,18 @@
+body { margin: 0; font-family: Arial, sans-serif; background: #f5f2ed; color: #282828; }
+header { background: #272449; color: white; padding: 18px; text-align: center; }
+nav ul {
+  list-style: none; /* removes bullets */
+  padding: 0;
+  margin: 0;
+}
+nav li { display: inline-block; /* horizontal menu */ margin: 5px 12px; }
+nav a { display: block; color: white; text-decoration: none; padding: 10px 16px; border-radius: 6px; }
+nav a:hover { background: #e34f78; }
+main { max-width: 800px; margin: 25px auto; padding: 0 18px; }
+section { background: white; padding: 18px; margin-bottom: 14px; border-radius: 8px; }
+
+/* At 600px or less, stack menu items vertically. */
+@media (max-width: 600px) {
+  nav li { display: block; margin: 5px 0; }
+  nav a { background: #39345f; }
+}

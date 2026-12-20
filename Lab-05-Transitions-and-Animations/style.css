@@ -1,0 +1,22 @@
+body { font-family: Arial, sans-serif; background: #fff8ef; color: #3d2b1f; padding: 30px; text-align: center; }
+.brew-button {
+  background: #8b4513;
+  color: white;
+  border: 0;
+  border-radius: 8px;
+  padding: 14px 24px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease; /* smooth change over 0.3 seconds */
+}
+.brew-button:hover { background-color: #d97706; }
+.coffee-bean {
+  display: inline-block;
+  margin-top: 20px;
+  font-size: 5rem;
+  animation: rotate 2s linear infinite; /* repeats forever */
+}
+@keyframes rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}

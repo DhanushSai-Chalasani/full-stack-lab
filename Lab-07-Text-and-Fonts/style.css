@@ -1,0 +1,36 @@
+body {
+  margin: 0;
+  padding: 28px;
+  background: #111827;
+  color: #f9f4e8;
+  font-family: "Roboto", Arial, sans-serif; /* font-family */
+  font-size: 16px; /* font-size */
+}
+main { max-width: 800px; margin: auto; }
+h1 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 2.4rem;
+  font-weight: 700; /* boldness */
+  font-style: normal;
+  text-align: center; /* alignment */
+}
+.series-title {
+  color: #e85b52;
+  font-family: "Roboto", sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 0.22em; /* space between letters */
+  text-align: center;
+}
+.description { line-height: 1.8; text-align: justify; }
+.movie-title {
+  font-family: Georgia, serif;
+  font-style: italic; /* italic text */
+  text-decoration: underline; /* underline */
+  text-align: center;
+}
+.quote { font-size: 1.2rem; font-weight: 700; text-align: center; }
+.music-note { word-spacing: 0.35em; line-height: 1.8; }
+.uppercase { text-transform: uppercase; letter-spacing: 0.08em; }
+a { color: #f5c76b; text-decoration: none; }
+a:hover { text-decoration: underline; }
