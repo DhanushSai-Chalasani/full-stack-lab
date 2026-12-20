@@ -1,0 +1,28 @@
+/* EXTERNAL CSS: affects all paragraphs on this page */
+body {
+  margin: 0;
+  padding: 24px;
+  background: #101827;
+  color: #f5f1e8;
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+}
+
+p {
+  font-family: "Trebuchet MS", sans-serif;
+  line-height: 1.8;
+}
+
+a {
+  color: #7ed6df;
+}
+
+img {
+  width: min(100%, 520px);
+  border-radius: 12px;
+}
+
+figcaption {
+  color: #b9c2d0;
+  font-size: 0.9rem;
+}
