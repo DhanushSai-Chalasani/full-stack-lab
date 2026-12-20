@@ -1,0 +1,61 @@
+/* Element selector: selects every paragraph */
+p {
+  color: #344054;
+  font-size: 1.05rem;
+}
+
+/* ID selector: targets the one element with id="royal-notice" */
+#royal-notice {
+  background: #fff1c7;
+  border-left: 6px solid #b7791f;
+  padding: 14px;
+  margin: 18px 0;
+}
+
+/* Class selector: can be reused on multiple elements */
+.favourite {
+  color: #a52a2a;
+  font-weight: bold;
+}
+
+/* Attribute selector: href containing the text "http" */
+a[href*="http"] {
+  color: #075e9a;
+  text-decoration: underline;
+}
+
+/* Pseudo-class: changes link appearance while the pointer is over it */
+a:hover {
+  color: #d63384;
+  background: #fff0f6;
+}
+
+/* Pseudo-element: styles only the first letter of each paragraph */
+p::first-letter {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+/* Pseudo-class: selects even-numbered list items */
+li:nth-child(even) {
+  background: #e7f5e9;
+}
+
+/* Pseudo-element: inserts generated content before every h2 */
+h2::before {
+  content: "✦ ";
+  color: #d49a25;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f4ed;
+  padding: 24px;
+  line-height: 1.6;
+}
+
+main {
+  max-width: 760px;
+  margin: auto;
+}
+li { padding: 8px; }
